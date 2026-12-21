@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="generator" content="suncoast-v18-mobile-review">
+<title>Suncoast Sports Arctic Hero's Journey v18 — Shot Review</title>
+<style>
+:root{
+  --bg:#f4f5f7; --panel:#ffffff; --panel2:#eef0f3; --text:#16181d; --muted:#5d6470; --line:#d9dde3;
+  --accent:#2563eb; --green:#15803d; --greenbg:#dcfce7; --amber:#b45309; --amberbg:#fef3c7; --graybg:#e5e7eb;
+  --shadow:0 1px 3px rgba(0,0,0,.08);
+  --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --text:#e8eaed; --muted:#9aa3b2; --line:#2b313c;
+    --accent:#60a5fa; --green:#4ade80; --greenbg:#12351f; --amber:#fbbf24; --amberbg:#3a2a08; --graybg:#2a2f39;
+    --shadow:0 1px 3px rgba(0,0,0,.5);}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding-bottom:calc(84px + var(--safe-b))}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:10px;padding:6px 12px;touch-action:manipulation}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+
+/* ---------- Sticky top bar ---------- */
+.top{position:sticky;top:0;z-index:30;background:var(--panel);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  padding:calc(6px + var(--safe-t)) 0 6px}
+.title-row{display:flex;align-items:baseline;gap:8px;padding:0 12px;min-width:0}
+h1{font-size:15px;margin:0;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{color:var(--muted);font-size:12px;white-space:nowrap;margin-left:auto}
+.saved{font-size:11px;color:var(--green);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:45vw}
+.saved.err{color:#dc2626}
+.cutnote{display:none}
+.filters{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:6px 12px 2px}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;min-height:36px;padding:4px 13px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap;background:var(--panel2)}
+.chip b{font-variant-numeric:tabular-nums;font-weight:700;opacity:.8}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.edited:not(.on){color:var(--amber);border-color:var(--amber)}
+.chip.act{font-weight:500;font-size:13px}
+.sep{flex:0 0 auto;width:1px;background:var(--line);margin:4px 3px}
+
+/* ---------- Shot cards ---------- */
+.wrap{padding:10px 10px 20px;display:flex;flex-direction:column;gap:14px;max-width:1280px;margin:0 auto}
+.shot{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:12px;
+  display:flex;flex-direction:column;gap:8px;scroll-margin-top:calc(96px + var(--safe-t));border-left:5px solid transparent}
+.shot.hidden{display:none}
+.shot.s-locked{border-left-color:var(--green)}
+.shot.s-edit{border-left-color:var(--amber)}
+.sh{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.shotno{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;margin-right:2px}
+.meta{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums}
+.rev{margin-left:auto;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--graybg);color:var(--muted);white-space:nowrap}
+.s-locked .rev{background:var(--greenbg);color:var(--green)}
+.s-edit .rev{background:var(--amberbg);color:var(--amber)}
+.badges{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.badge.lk10{color:var(--green);border-color:var(--green);background:var(--greenbg);font-weight:600}
+.badge.ed12{color:var(--amber);border-color:var(--amber);background:var(--amberbg);font-weight:700}
+.slot{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted)}
+.chg{margin:0;font-size:13px;color:var(--amber)}
+.dlabel{margin:0;font-size:14.5px}
+
+.media{display:flex;flex-direction:column;align-items:center;gap:8px}
+.vidwrap{position:relative;width:100%;max-width:calc(40vh * 9 / 16);max-width:calc(40svh * 9 / 16);margin:0 auto;aspect-ratio:9/16;background:#000;border-radius:12px;overflow:hidden;cursor:pointer}
+.vidwrap video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.playbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;border:2px solid rgba(255,255,255,.85);
+  background:rgba(0,0,0,.5);color:#fff;font-size:28px;line-height:1;display:flex;align-items:center;justify-content:center;padding:0 0 0 4px;pointer-events:none}
+.vidwrap.playing .playbtn,.vidwrap.started .playbtn{display:none}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;max-width:300px}
+figure{margin:0;text-align:center;min-width:0}
+figure img{display:block;width:auto;max-width:100%;height:auto;max-height:11vh;max-height:11svh;aspect-ratio:160/282;object-fit:cover;margin:0 auto;border-radius:8px;background:#000;border:1px solid var(--line);cursor:zoom-in}
+figcaption{margin-top:3px;font-weight:700;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+.status{display:grid;grid-template-columns:1fr 1.25fr 0.8fr;gap:8px}
+.status button{min-height:48px;font-size:15px;font-weight:600;padding:6px 4px;text-align:center;white-space:nowrap}
+.status button.on[data-v="unreviewed"]{background:var(--graybg);border-color:var(--muted);font-weight:800}
+.status button.on[data-v="locked"]{background:var(--greenbg);border-color:var(--green);color:var(--green);font-weight:800;box-shadow:inset 0 0 0 1px var(--green)}
+.status button.on[data-v="edit"]{background:var(--amberbg);border-color:var(--amber);color:var(--amber);font-weight:800;box-shadow:inset 0 0 0 1px var(--amber)}
+textarea.note{width:100%;min-height:84px;resize:vertical;font-family:inherit;font-size:16px;line-height:1.4;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px}
+textarea.note:focus{outline:2px solid var(--accent);outline-offset:-1px}
+.desc,.ctrl{display:flex;flex-direction:column;gap:8px;min-width:0}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+
+/* ---------- Sticky bottom bar ---------- */
+.bottom{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--panel);border-top:1px solid var(--line);
+  box-shadow:0 -1px 4px rgba(0,0,0,.08);padding:8px 10px calc(8px + var(--safe-b));display:flex;align-items:center;gap:8px}
+.bcounts{display:flex;flex-direction:column;font-size:12px;line-height:1.3;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:0}
+.bcounts .lk{color:var(--green);font-weight:700}
+.bcounts .ed{color:var(--amber);font-weight:700}
+.bcounts .un{color:var(--muted);font-weight:700}
+.bottom button{min-height:46px;font-weight:700;font-size:14px;padding:6px 10px;white-space:nowrap}
+@media (max-width:400px){ .bottom button{font-size:13px;padding:6px 8px} .bottom{gap:6px;padding-left:8px;padding-right:8px} .bcounts{font-size:11.5px} }
+#nextBtn{margin-left:auto}
+#copyBtn{flex:0 0 auto}
+#dlBtn{display:none}
+.toast{position:fixed;left:50%;bottom:calc(76px + var(--safe-b));transform:translate(-50%,10px);background:#111827;color:#fff;padding:10px 18px;border-radius:999px;
+  font-weight:700;font-size:15px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:70}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Lightbox & fallback modal ---------- */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:60;cursor:zoom-out;touch-action:pinch-zoom}
+.lightbox.open{display:flex}
+.lightbox img{max-height:92vh;max-height:92dvh;max-width:96vw;border-radius:6px}
+.lightbox .close{position:absolute;top:calc(10px + var(--safe-t));right:12px;min-height:44px;min-width:44px;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;border-color:rgba(255,255,255,.4);font-size:20px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:65}
+.modal.open{display:flex}
+.sheet{background:var(--panel);color:var(--text);width:100%;max-width:720px;border-radius:16px 16px 0 0;padding:14px 14px calc(14px + var(--safe-b));display:flex;flex-direction:column;gap:10px;max-height:90vh}
+.sheet h2{margin:0;font-size:16px}
+.sheet textarea{width:100%;height:45vh;font:16px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px;-webkit-user-select:text;user-select:text}
+.sheet .row{display:flex;gap:8px}
+.sheet .row button{min-height:46px;flex:1;font-weight:700}
+
+/* ---------- Desktop / tablet ---------- */
+@media (min-width:768px){
+  body{font-size:14px;padding-bottom:76px}
+  h1{font-size:18px}
+  .cutnote{display:block;padding:2px 12px 0;font-size:12px;color:var(--muted)}
+  .top{padding-bottom:8px}
+  .chip{min-height:32px;font-size:13px}
+  .wrap{padding:16px;gap:16px}
+  .shot{display:grid;grid-template-columns:minmax(220px,300px) 1fr;grid-template-rows:auto auto 1fr;column-gap:18px;row-gap:8px;padding:14px}
+  .sh{grid-column:2;grid-row:1}
+  .desc{grid-column:2;grid-row:2}
+  .media{grid-column:1;grid-row:1 / span 3;align-self:start}
+  .ctrl{grid-column:2;grid-row:3}
+  figure img{max-height:none}
+  .vidwrap,.strip{max-width:100%}
+  textarea.note{min-height:110px;font-size:15px}
+  .status{max-width:520px}
+  #dlBtn{display:inline-block}
+  .bottom{padding-left:16px;padding-right:16px}
+  .bcounts{flex-direction:row;gap:12px;font-size:13px;margin-right:auto}
+  .modal{align-items:center}
+  .sheet{border-radius:16px}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="title-row">
+    <h1>Suncoast v18 — Shot-by-Shot Review</h1>
+    <span class="saved" id="saved">Saved ✓</span>
+    <span class="sub" id="shownCount"></span>
+  </div>
+  <div class="cutnote">Suncoast Sports Arctic Hero's Journey v18 · 42 shots · 4,224 frames @ 24 fps · 41 shots locked from v17 (unchanged, frame-identical) · 1 updated in v18 (#40: the descending chest is replaced by the picture-accurate Topps Arctic Basketball hobby box from #41/#42). #40 is ready for review; please leave notes. <a href="shot40_v18_contact.jpg" target="_blank">#40 contact sheet</a></div>
+  <nav class="filters" id="filters" aria-label="Filters">
+    <button class="chip on" data-f="all">All <b id="fAll">42</b></button>
+    <button class="chip edited" data-f="edited">Updated in v18 <b id="fEdited">1</b></button>
+    <button class="chip" data-f="unreviewed">Unreviewed <b id="fUnrev">8</b></button>
+    <button class="chip" data-f="edit">Needs Edit <b id="fEdit">0</b></button>
+    <button class="chip" data-f="locked">Locked <b id="fLocked">34</b></button>
+    <span class="sep" aria-hidden="true"></span>
+    <span id="actFilters" style="display:contents"></span>
+  </nav>
+</header>
+
+<main class="wrap" id="rows"></main>
+<div class="empty" id="empty" hidden>No shots match these filters.</div>
+
+<footer class="bottom" id="bottom">
+  <div class="bcounts" aria-live="polite">
+    <span class="lk">✓ <b id="cLocked">34</b> Locked</span>
+    <span class="ed">✎ <b id="cEdit">0</b> Edit</span>
+    <span class="un"><b id="cUnrev">8</b> Left</span>
+  </div>
+  <button id="nextBtn" title="Jump to the next unreviewed shot">Next Unreviewed ↓</button>
+  <button id="dlBtn">Download Notes (.txt)</button>
+  <button class="primary" id="copyBtn">Copy Feedback</button>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+<div class="lightbox" id="lightbox"><img alt=""><button class="close" aria-label="Close">✕</button></div>
+<div class="modal" id="fallback" role="dialog" aria-modal="true" aria-label="Feedback text">
+  <div class="sheet">
+    <h2 id="fallbackTitle">Feedback — select all and copy</h2>
+    <textarea id="fallbackText" readonly></textarea>
+    <div class="row"><button id="fallbackSelect">Select All</button><button class="primary" id="fallbackClose">Done</button></div>
+  </div>
+</div>
+
+<script>
+const SHOTS =  [{"n": 1, "id": "title", "act": "Opening & Shop", "label": "Opening title card — Japanese プレゼンツ, 北極の冒険, 2025-26 Topps Arctic Basketball, setchecklists.com (small) at the bottom", "sf": 0, "ef": 119, "dur": 5.0, "lk": true, "ed": false, "v11": 1}, {"n": 2, "id": "fl01", "act": "Opening & Shop", "label": "Reimagined wide establishing shot: Florida Gulf Coast beach, palms, alligators, boardwalk and the coastal Suncoast Sports shop, camera gliding in", "sf": 120, "ef": 260, "dur": 5.875, "lk": true, "ed": false, "v11": 2}, {"n": 3, "id": "s04", "act": "Opening & Shop", "label": "Muscular Logan in his Naruto-style outfit (orange/navy jacket, headband, LOGAN name tag) briefs the adult players inside the daytime shop", "sf": 261, "ef": 368, "dur": 4.5, "lk": true, "ed": false, "v11": 4}, {"n": 4, "id": "s05r", "act": "Opening & Shop", "label": "Players react inside the lighter, daytime shop to Logan yelling", "sf": 369, "ef": 417, "dur": 2.042, "lk": true, "ed": false, "v11": 5}, {"n": 5, "id": "s06c", "act": "Opening & Shop", "label": "Florida coast daytime: the team jumps over alligators on the beach — LeBron's red cape flip transition", "sf": 418, "ef": 491, "dur": 3.083, "lk": true, "ed": false, "v11": 6}, {"n": 6, "id": "antwoods", "act": "Ant-Man", "label": "Regular Ant-Man (Timberwolves jersey, normal arms) runs through the woods", "sf": 492, "ef": 587, "dur": 4.0, "lk": true, "ed": false, "v11": 7}, {"n": 7, "id": "s08", "act": "Ant-Man", "label": "Ant vs forest dragon aftermath — Ant roaring on the ground (moved up from v10 #12, unchanged)", "sf": 588, "ef": 659, "dur": 3.0, "lk": true, "ed": false, "v11": 8}, {"n": 8, "id": "wolf_dragon", "act": "Dirk", "label": "Wolf-form Ant-Man (EDWARDS on the back of the jersey) runs toward the forest dragon (dragon intro)", "sf": 660, "ef": 755, "dur": 4.0, "lk": true, "ed": false, "v11": 9}, {"n": 9, "id": "s15", "act": "Ant-Man", "label": "Wolf-Ant vs the forest dragon", "sf": 756, "ef": 875, "dur": 5.0, "lk": true, "ed": false, "v11": 10}, {"n": 10, "id": "s16", "act": "Ant-Man", "label": "Wolf charge through the forest, Ant-Man back in Wolves jersey", "sf": 876, "ef": 995, "dur": 5.0, "lk": true, "ed": false, "v11": 11}, {"n": 11, "id": "ant03", "act": "Ant-Man", "label": "Full human Anthony Edwards (WOLVES 5 jersey) opens the chest with gold glowing inside, pulls out a golden card and looks at it happily", "sf": 996, "ef": 1112, "dur": 4.875, "lk": true, "ed": false, "v11": 12}, {"n": 12, "id": "card_ant", "act": "Ant-Man", "label": "Ant-Man player card reveal — チェスト・レリック解放", "sf": 1113, "ef": 1208, "dur": 4.0, "lk": true, "ed": false, "v11": 13}, {"n": 13, "id": "w04", "act": "Wemby", "label": "Wemby runs into the western city in his Spurs jersey, then morphs into the sheriff - boots, jacket, hat and guns, Spurs jersey under the jacket", "sf": 1209, "ef": 1407, "dur": 8.292, "lk": true, "ed": false, "v11": 14}, {"n": 14, "id": "w05", "act": "Wemby", "label": "Tiny sheriff Wemby faces the colossal, uninjured dragon in the burning city", "sf": 1408, "ef": 1494, "dur": 3.625, "lk": true, "ed": false, "v11": 15}, {"n": 15, "id": "w06", "act": "Wemby", "label": "Sheriff Wemby (Spurs jersey under the jacket) shoots; the bullet hits the flying dragon — natural speed, dragon fly-away ending trimmed", "sf": 1495, "ef": 1573, "dur": 3.292, "lk": true, "ed": false, "v11": 16}, {"n": 16, "id": "w07", "act": "Wemby", "label": "Sheriff Wemby, seen over the shoulder, shoots the colossal dragon; it is hit, suffers and crashes dead in the dusty street", "sf": 1574, "ef": 1730, "dur": 6.542, "lk": true, "ed": false, "v11": 17}, {"n": 17, "id": "w08", "act": "Wemby", "label": "Slain dragon behind; sheriff Wemby in the Spurs jersey holds up the gold card", "sf": 1731, "ef": 1827, "dur": 4.042, "lk": true, "ed": false, "v11": 18}, {"n": 18, "id": "card_wemby", "act": "Wemby", "label": "Wemby player card reveal — チェスト・レリック解放", "sf": 1828, "ef": 1926, "dur": 4.125, "lk": true, "ed": false, "v11": 19}, {"n": 19, "id": "s22", "act": "Dirk", "label": "Dirk in the snow, holding staffs", "sf": 1927, "ef": 2010, "dur": 3.5, "lk": true, "ed": false, "v11": 20}, {"n": 20, "id": "s23", "act": "Tatum", "label": "Tatum walks the lantern-lit street in Celtics jersey", "sf": 2011, "ef": 2118, "dur": 4.5, "lk": true, "ed": false, "v11": 21}, {"n": 21, "id": "s25", "act": "Dirk", "label": "Dirk close-up with the glowing chest relic", "sf": 2119, "ef": 2239, "dur": 5.042, "lk": true, "ed": false, "v11": 23}, {"n": 22, "id": "dirk_spear", "act": "Dirk", "label": "Dirk in the Mavericks jersey throws the spear one-handed like a javelin at the dragon; it pierces the dragon and the dragon crashes dead into the snow", "sf": 2240, "ef": 2368, "dur": 5.375, "lk": true, "ed": false, "v11": 24}, {"n": 23, "id": "s27", "act": "Dirk", "label": "Dirk chest relic pull", "sf": 2369, "ef": 2485, "dur": 4.875, "lk": true, "ed": false, "v11": 25}, {"n": 24, "id": "card_dirk", "act": "Dirk", "label": "Dirk player card reveal — チェスト・レリック解放", "sf": 2486, "ef": 2557, "dur": 3.0, "lk": true, "ed": false, "v11": 26}, {"n": 25, "id": "s26a", "act": "Tatum", "label": "Tatum wind-up in the bamboo forest", "sf": 2558, "ef": 2623, "dur": 2.75, "lk": true, "ed": false, "v11": 27}, {"n": 26, "id": "s26b", "act": "Tatum", "label": "Tatum blasts the dragon in the bamboo forest", "sf": 2624, "ef": 2744, "dur": 5.042, "lk": true, "ed": false, "v11": 28}, {"n": 27, "id": "s29", "act": "Tatum", "label": "Tatum chest relic pull", "sf": 2745, "ef": 2804, "dur": 2.5, "lk": true, "ed": false, "v11": 29}, {"n": 28, "id": "card_tatum", "act": "Tatum", "label": "Tatum player card reveal — チェスト・レリック解放", "sf": 2805, "ef": 2880, "dur": 3.167, "lk": true, "ed": false, "v11": 30}, {"n": 29, "id": "heli", "act": "LeBron", "label": "Small charcoal Fanatics helicopter flies over the volcano — hand-drawn cel style", "sf": 2881, "ef": 2983, "dur": 4.292, "lk": true, "ed": false, "v11": 31}, {"n": 30, "id": "l02", "act": "LeBron", "label": "LeBron and Bronny at the helicopter landing — \"Enjoy the G-League\" caption", "sf": 2984, "ef": 3065, "dur": 3.417, "lk": true, "ed": false, "v11": 32}, {"n": 31, "id": "b03", "act": "LeBron", "label": "King LeBron transformation", "sf": 3066, "ef": 3186, "dur": 5.042, "lk": true, "ed": false, "v11": 33}, {"n": 32, "id": "b04", "act": "LeBron", "label": "King LeBron faces the dragon", "sf": 3187, "ef": 3290, "dur": 4.333, "lk": true, "ed": false, "v11": 34}, {"n": 33, "id": "b05a", "act": "LeBron", "label": "King LeBron fights the dragon", "sf": 3291, "ef": 3373, "dur": 3.458, "lk": true, "ed": false, "v11": 35}, {"n": 34, "id": "sc12", "act": "LeBron", "label": "King LeBron leaps into the dragon strike over the volcano", "sf": 3374, "ef": 3493, "dur": 5.0, "lk": true, "ed": false, "v11": 36}, {"n": 35, "id": "strike", "act": "LeBron", "label": "LeBron strike, softened to the 90s cel grade", "sf": 3494, "ef": 3614, "dur": 5.042, "lk": true, "ed": false, "v11": 37}, {"n": 36, "id": "b06t", "act": "LeBron", "label": "LeBron aftermath — kneeling over the chest", "sf": 3615, "ef": 3653, "dur": 1.625, "lk": true, "ed": false, "v11": 38}, {"n": 37, "id": "b07a", "act": "LeBron", "label": "LeBron chest relic pull", "sf": 3654, "ef": 3691, "dur": 1.583, "lk": true, "ed": false, "v11": 39}, {"n": 38, "id": "card_lebron", "act": "LeBron", "label": "LeBron player card reveal — チェスト・レリック解放", "sf": 3692, "ef": 3751, "dur": 2.5, "lk": true, "ed": false, "v11": 40}, {"n": 39, "id": "five", "act": "Finale", "label": "5-panel return — each hero in his own panel", "sf": 3752, "ef": 3872, "dur": 5.042, "lk": true, "ed": false, "v11": 41}, {"n": 40, "id": "cards", "act": "Finale", "label": "The guys gather inside the bright shop and combine the cards - beam of light bursts through the ceiling, the Topps Arctic Basketball hobby box descends", "sf": 3873, "ef": 3990, "dur": 4.917, "lk": false, "ed": true, "v11": 42, "chg": "Reviewer note: the descending chest is replaced by the picture-accurate Topps Arctic Basketball hobby box from the next scene (#41/#42). The box is the exact box from #41/#42, composited along the chest's tracked descent, scale and camera motion; the chest is fully covered/removed. Same 118 frames, same timing. Other 41 shots unchanged from v17."}, {"n": 41, "id": "box", "act": "Finale", "label": "Suncoast Sports box catch and celebration — Logan in his Naruto costume and the 5 heroes (updated interior)", "sf": 3991, "ef": 4108, "dur": 4.917, "lk": true, "ed": false, "v11": 43}, {"n": 42, "id": "endcard", "act": "Finale", "label": "Japanese end card — big yellow \"Jan 7th 2027\", サンコースト・スポーツ, cards and box fade in together, setchecklists.com in small yellow Japanese brush-style script at the bottom", "sf": 4109, "ef": 4223, "dur": 4.792, "lk": true, "ed": false, "v11": 44}];
+const FPS = 24;
+const KEY = "suncoast_v18_review_v1";
+const STATUSES = [["locked","✓ Lock"],["edit","✎ Needs Edit"],["unreviewed","Clear"]];
+const pad = n => String(n).padStart(2,"0");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tc = f => { const t = f / FPS; const m = Math.floor(t / 60); const s = t - m * 60; return m + ":" + (s < 10 ? "0" : "") + s.toFixed(1); };
+
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { state = {}; }
+const st = n => state[n] || (state[n] = {status: (SHOTS.find(s => s.n === n) || {}).lk ? "locked" : "unreviewed", note:""});
+let storageOK = true;
+try { localStorage.setItem(KEY+":probe","1"); localStorage.removeItem(KEY+":probe"); } catch(e) { storageOK = false; }
+
+const savedEl = document.getElementById("saved");
+let savedTimer = null;
+function persist(){
+  try {
+    localStorage.setItem(KEY, JSON.stringify(state));
+    savedEl.classList.remove("err");
+    savedEl.textContent = "Saved ✓ " + new Date().toLocaleTimeString([], {hour:"numeric",minute:"2-digit"});
+  } catch(e) {
+    savedEl.classList.add("err");
+    savedEl.textContent = "NOT saved — use Download Notes";
+  }
+  clearTimeout(savedTimer);
+}
+if (!storageOK){ savedEl.classList.add("err"); savedEl.textContent = "Storage unavailable"; }
+else if (Object.keys(state).length){ savedEl.textContent = "Saved ✓ (restored)"; }
+
+// Build shot cards
+const list = document.getElementById("rows");
+for (const s of SHOTS){
+  const nn = pad(s.n);
+  const card = document.createElement("article");
+  card.className = "shot";
+  card.id = "shot-" + nn;
+  card.dataset.shot = s.n; card.dataset.act = s.act; card.dataset.ed = s.ed ? "1" : "0";
+  const badge = s.ed ? '<span class="badge ed12">Updated in v18 · Needs review</span>' : '<span class="badge lk10">Locked from v17</span>';
+  card.innerHTML =
+    '<div class="sh">' +
+      '<span class="shotno">#' + nn + '</span>' +
+      '<span class="meta">' + tc(s.sf) + '–' + tc(s.ef + 1) + ' · ' + Number(s.dur).toFixed(1) + 's · frames ' + s.sf + '–' + s.ef + '</span>' +
+      '<span class="rev"></span>' +
+    '</div>' +
+    '<div class="desc">' +
+      '<div class="badges"><span class="badge">' + esc(s.act) + '</span><span class="slot">' + esc(s.id) + '</span>' + badge + '<span class="slot">· v11 #' + pad(s.v11) + '</span></div>' +
+      (s.chg ? '<p class="chg">Change: ' + esc(s.chg) + '</p>' : '') +
+      '<p class="dlabel">' + esc(s.label) + '</p>' +
+      '</div>' +
+      '<div class="media">' +
+      '<div class="vidwrap" data-nn="' + nn + '">' +
+        '<video src="shots/shot_' + nn + '.mp4?v=18" poster="thumbs/start_' + nn + '.jpg" controls playsinline webkit-playsinline muted loop preload="none" aria-label="Shot #' + nn + ' silent clip"></video>' +
+      '</div>' +
+      '<div class="strip">' +
+        '<figure><img src="thumbs/start_' + nn + '.jpg" loading="lazy" decoding="async" width="160" height="282" alt="Shot #' + nn + ' start frame ' + s.sf + '" data-full="1"><figcaption>Start · ' + s.sf + '</figcaption></figure>' +
+        '<figure><img src="thumbs/end_' + nn + '.jpg" loading="lazy" decoding="async" width="160" height="282" alt="Shot #' + nn + ' end frame ' + s.ef + '" data-full="1"><figcaption>End · ' + s.ef + '</figcaption></figure>' +
+      '</div>' +
+    '</div>' +
+    '<div class="ctrl">' +
+      '<div class="status">' + STATUSES.map(x => '<button data-status="' + x[0] + '" data-v="' + x[0] + '">' + x[1] + '</button>').join("") + '</div>' +
+      '<textarea class="note" placeholder="Notes for shot #' + nn + '…" spellcheck="true"></textarea>' +
+    '</div>';
+  list.appendChild(card);
+  const cur = st(s.n);
+  card.querySelector("textarea.note").value = cur.note || "";
+  paintStatus(card, cur.status || "unreviewed");
+}
+
+function paintStatus(card, v){
+  card.classList.remove("s-locked","s-edit");
+  if (v === "locked") card.classList.add("s-locked");
+  if (v === "edit") card.classList.add("s-edit");
+  card.querySelectorAll(".status button").forEach(b => { const on = b.dataset.v === v; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+  const rev = card.querySelector(".rev");
+  rev.textContent = v === "locked" ? "✓ Locked" : v === "edit" ? "✎ Needs Edit" : "Unreviewed";
+  card.dataset.status = v;
+}
+
+function counts(){
+  let l=0,e=0,u=0;
+  for (const s of SHOTS){ const v = st(s.n).status || "unreviewed"; if (v==="locked") l++; else if (v==="edit") e++; else u++; }
+  document.getElementById("cLocked").textContent = l;
+  document.getElementById("cEdit").textContent = e;
+  document.getElementById("cUnrev").textContent = u;
+  document.getElementById("fAll").textContent = SHOTS.length;
+  document.getElementById("fEdited").textContent = SHOTS.filter(s => s.ed).length;
+  document.getElementById("fUnrev").textContent = u;
+  document.getElementById("fEdit").textContent = e;
+  document.getElementById("fLocked").textContent = l;
+}
+
+// Filters
+let fStatus = "all", fAct = "all";
+const acts = [];
+for (const s of SHOTS) if (!acts.includes(s.act)) acts.push(s.act);
+const actBox = document.getElementById("actFilters");
+[["all","All Acts"], ...acts.map(a => [a,a])].forEach(x => { const b = document.createElement("button"); b.className = "chip act" + (x[0]==="all" ? " on" : ""); b.dataset.act = x[0]; b.textContent = x[1]; actBox.appendChild(b); });
+function applyFilters(){
+  let shown = 0;
+  list.querySelectorAll(".shot").forEach(card => {
+    const sv = card.dataset.status;
+    const okS = fStatus === "all" || (fStatus === "edited" ? card.dataset.ed === "1" : sv === fStatus);
+    const okA = fAct === "all" || card.dataset.act === fAct;
+    const vis = okS && okA;
+    card.classList.toggle("hidden", !vis);
+    if (vis) shown++; else { const v = card.querySelector("video"); if (v && !v.paused) v.pause(); }
+  });
+  document.getElementById("empty").hidden = shown > 0;
+  document.getElementById("shownCount").textContent = shown === SHOTS.length ? "" : shown + " shown";
+}
+document.getElementById("filters").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.f !== undefined){
+    fStatus = b.dataset.f;
+    document.querySelectorAll("#filters .chip[data-f]").forEach(x => x.classList.toggle("on", x===b));
+  } else if (b.dataset.act !== undefined){
+    fAct = b.dataset.act;
+    actBox.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x===b));
+  }
+  applyFilters();
+  window.scrollTo(0, 0);
+});
+
+// Video: native controls + preload=none for reliable iOS Safari playback, only one playing at a time
+function pauseOthers(except){
+  document.querySelectorAll("video").forEach(v => { if (v !== except && !v.paused) v.pause(); });
+}
+list.addEventListener("play", e => { if (e.target.tagName === "VIDEO"){ pauseOthers(e.target); } }, true);
+
+// Card interactions
+list.addEventListener("click", e => {
+  const card = e.target.closest(".shot"); if (!card) return;
+  const n = +card.dataset.shot;
+  const sb = e.target.closest("button[data-status]");
+  if (sb){
+    st(n).status = sb.dataset.status; paintStatus(card, sb.dataset.status); counts(); persist();
+    if (fStatus !== "all" && fStatus !== "edited") applyFilters();
+    return;
+  }
+  const img = e.target.closest("img[data-full]");
+  if (img){ const lbx = document.getElementById("lightbox"); lbx.querySelector("img").src = img.src; lbx.classList.add("open"); document.body.style.overflow = "hidden"; }
+});
+
+// Lightbox: tap to close
+const lb = document.getElementById("lightbox");
+function closeLb(){ lb.classList.remove("open"); document.body.style.overflow = ""; }
+lb.addEventListener("click", closeLb);
+document.addEventListener("keydown", e => { if (e.key === "Escape"){ closeLb(); closeFallback(); } });
+
+let noteTimer = null;
+list.addEventListener("input", e => {
+  const ta = e.target.closest("textarea.note"); if (!ta) return;
+  const card = ta.closest(".shot"); st(+card.dataset.shot).note = ta.value;
+  savedEl.textContent = "Saving…";
+  clearTimeout(noteTimer); noteTimer = setTimeout(persist, 250);
+});
+list.addEventListener("change", e => { if (e.target.closest("textarea.note")) persist(); });
+list.addEventListener("focusout", e => { if (e.target.closest("textarea.note")) { clearTimeout(noteTimer); persist(); } });
+window.addEventListener("beforeunload", () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} });
+window.addEventListener("pagehide", () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} });
+
+// Next unreviewed jump
+document.getElementById("nextBtn").addEventListener("click", () => {
+  const cards = [...list.querySelectorAll(".shot")].filter(c => !c.classList.contains("hidden") && c.dataset.status === "unreviewed");
+  if (!cards.length){ toast("No unreviewed shots here"); return; }
+  const topH = document.getElementById("top").offsetHeight + 8;
+  let next = cards.find(c => c.getBoundingClientRect().top > topH + 40);
+  if (!next) next = cards[0];
+  next.scrollIntoView({block:"start", behavior:"smooth"});
+});
+
+// Export (same format as before)
+function buildList(){
+  const edits = SHOTS.filter(s => st(s.n).status === "edit");
+  const locked = SHOTS.filter(s => st(s.n).status === "locked");
+  const unrev = SHOTS.filter(s => (st(s.n).status || "unreviewed") === "unreviewed");
+  const L = [];
+  L.push("Suncoast Sports Arctic Hero's Journey v18 — Shot Review");
+  L.push("Locked: " + locked.length + " · Needs Edit: " + edits.length + " · Unreviewed: " + unrev.length + " · Total: " + SHOTS.length);
+  L.push("");
+  L.push("## Needs Edit (" + edits.length + ")");
+  if (!edits.length) L.push("(none)");
+  for (const s of edits){
+    const note = (st(s.n).note || "").trim();
+    L.push("- Shot #" + pad(s.n) + " (" + s.id + ", " + s.act + ") — frames " + s.sf + "–" + s.ef + ": " + s.label);
+    L.push("  - Note: " + (note ? note.replace(/\n/g, "\n    ") : "(no note)"));
+  }
+  L.push("");
+  L.push("## Locked (" + locked.length + ")");
+  L.push(locked.length ? locked.map(s => "#" + pad(s.n)).join(", ") : "(none)");
+  const notedOther = SHOTS.filter(s => st(s.n).status !== "edit" && (st(s.n).note || "").trim());
+  if (notedOther.length){
+    L.push("");
+    L.push("## Notes on shots not marked Needs Edit (" + notedOther.length + ")");
+    for (const s of notedOther) L.push("- Shot #" + pad(s.n) + " [" + (st(s.n).status === "locked" ? "LOCKED" : "Unreviewed") + "] frames " + s.sf + "–" + s.ef + ": " + st(s.n).note.trim().replace(/\n/g, "\n    "));
+  }
+  if (unrev.length){ L.push(""); L.push("## Unreviewed (" + unrev.length + ")"); L.push(unrev.map(s => "#" + pad(s.n)).join(", ")); }
+  return L.join("\n");
+}
+let toastTimer = null;
+function toast(msg){ const t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 1800); }
+const fb = document.getElementById("fallback");
+function showFallback(text, title){ document.getElementById("fallbackTitle").textContent = title; const t = document.getElementById("fallbackText"); t.value = text; fb.classList.add("open"); setTimeout(() => { t.focus(); t.select(); try { t.setSelectionRange(0, t.value.length); } catch(_){} }, 50); }
+function closeFallback(){ fb.classList.remove("open"); }
+document.getElementById("fallbackClose").addEventListener("click", closeFallback);
+document.getElementById("fallbackSelect").addEventListener("click", () => { const t = document.getElementById("fallbackText"); t.focus(); t.select(); try { t.setSelectionRange(0, t.value.length); } catch(_){} });
+fb.addEventListener("click", e => { if (e.target === fb) closeFallback(); });
+
+async function copyFeedback(){
+  try { clearTimeout(noteTimer); persist(); } catch(_){}
+  const text = buildList();
+  let ok = false;
+  try { if (navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(text); ok = true; } } catch(e) { ok = false; }
+  if (!ok){
+    try { const ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly",""); ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); ok = document.execCommand("copy"); ta.remove(); } catch(_){ ok = false; }
+  }
+  if (ok) toast("Copied!");
+  else showFallback(text, "Feedback — tap Select All, then Copy");
+}
+document.getElementById("copyBtn").addEventListener("click", copyFeedback);
+
+document.getElementById("dlBtn").addEventListener("click", () => {
+  const lines = [buildList(), "", "## Full shot-by-shot log", ""];
+  for (const s of SHOTS){ const c = st(s.n); const v = c.status === "locked" ? "LOCKED" : c.status === "edit" ? "Needs Edit" : "Unreviewed"; lines.push("#" + pad(s.n) + " | " + s.id + " | " + s.act + " | frames " + s.sf + "–" + s.ef + " | " + v + " | " + (c.note||"").replace(/\n/g," / ")); }
+  const blob = new Blob([lines.join("\n") + "\n"], {type:"text/plain;charset=utf-8"});
+  const a = document.createElement("a"); const d = new Date(); const stamp = d.getFullYear() + pad(d.getMonth()+1) + pad(d.getDate()) + "-" + pad(d.getHours()) + pad(d.getMinutes());
+  a.href = URL.createObjectURL(blob); a.download = "suncoast-v18-review-notes-" + stamp + ".txt"; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+});
+
+counts(); applyFilters();
+</script>
+</body>
+</html>
