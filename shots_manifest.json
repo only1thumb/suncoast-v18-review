@@ -1,11 +1,11 @@
 {
- "master": "/workspace/heros-journey/suncoast_arctic_heros_journey_v18_full.mp4",
- "master_sha256": "ec385d421f104d527a8d5fc3c5d245a8f60af61bfc73a29e47e0cd39d570f225",
+ "master": "/workspace/heros-journey/suncoast_arctic_heros_journey_v19_full.mp4",
+ "master_sha256": "726f1aad675c24732537d5b24136b513ea4795d7a849fd7883e8d6a63fa88914",
  "fps": 24,
  "total_frames": 4224,
  "frame_numbering": "0-based, start_frame and end_frame inclusive",
  "shot_count": 42,
- "note": "v18: shot #40 updated (descending chest replaced by the picture-accurate Topps Arctic Basketball hobby box from #41/#42). The other 41 shots are frame-identical (decoded SHA-256) to v17. #40 awaits Aaron's review.",
+ "note": "v19: shot #40 updated (Aaron's photo of the Topps Arctic box descends, landing ~60px lower than v18). The other 41 shots are frame-identical (decoded SHA-256) to v18/v17. #40 awaits Aaron's review.",
  "shots": [
   {
    "shot": 1,
@@ -26,8 +26,8 @@
    "review_clip_sha256": "2e66913485ac0516301d67e86dd519307b1d14bfadc321892fa5842da3736b26",
    "start_thumb_sha256": "95216d7663e6845eeea3bcbb5fcc24d255bedb77c7d650781426ef1c8872a6d6",
    "end_thumb_sha256": "bd7ef7565d6411fc20991e1cad731b3a09f1b997b2696d6cfeadcc835c64e89c",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 2,
@@ -51,8 +51,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "7efabd00938c4b8bae1211c47f6fad603c799894ab10ea008be3bab047bc8af6",
    "end_thumb_sha256": "cc25a2d2f34731ac60d1dd6e8d4a665634fcc06c4d1066e36243e95682b7c70d",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 3,
@@ -76,8 +76,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "9667a6e95ca2fc867eeeee0795ba222a150d68c2564440038194ef6b3cc7ef1f",
    "end_thumb_sha256": "6adb3e70cda87e6dd186ff3474482c820d5af677d7c0e9da3f37df9e0ca23a80",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 4,
@@ -101,8 +101,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "597e32de18d37ff0fc604ba0dbc788f3f9e2c7c9499f66120392720a6e2f7064",
    "end_thumb_sha256": "55f5923d77bcd827501e796afb3613126b24fad5ac99bf14d9afa2557f35ad05",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 5,
@@ -126,8 +126,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "5040b1c86d216e7288ae1e442b3580be5ed59b1f5e067cbe780459450f1e7ac1",
    "end_thumb_sha256": "9d27312ccc1026075f963f5da2a4ef3e8d0aef4679e359957126363f8e319146",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 6,
@@ -151,8 +151,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "511a50850d0e7b993cc87c6d2382d6f6becfa51aa2834f02dd01408d0044cd07",
    "end_thumb_sha256": "afd6638e0ee3861df2540e526f9b836bb256b45ea2be5f6d2c41a8c03b47b006",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 7,
@@ -176,8 +176,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "a454d547f7298ecb3444aa6a87d6dbb19d84435dc501f424cebf972f8edafc00",
    "end_thumb_sha256": "9ec66e0c5927c63b97b328ab715d04e8bf3558dc921e7bef5c480d5b984ef08c",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 8,
@@ -201,8 +201,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "47520a4c944d057b0d2c45c061fac2acea19df83e0a52971d511a9ee889b3c28",
    "end_thumb_sha256": "05f33a27c1c6cd015fca9bf50e60ab70db415390926e5b375f89be68b8573918",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 9,
@@ -226,8 +226,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "596d8ee4f61b4da4dc7718851431a8b5ca48ccd9fb4e6cb53fdca2f82421e21a",
    "end_thumb_sha256": "741267d0a54cee28b5852066ba3f0b857ac24b3f1ce048012aa111190745a13d",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 10,
@@ -251,8 +251,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "52c46450e79443754cac9bffe049b9dd8e48d543da817ceb401f52d9cbd006fc",
    "end_thumb_sha256": "7347c4845fbc6ae08bf9038298be8b1f6378cc45f06c1b08c1f5fe199896fa18",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 11,
@@ -273,8 +273,8 @@
    "review_clip_sha256": "dc7886bbc1f1564ddbde3aabc7ebcb63641dd817114dfbbfe8df11a8d177d9ac",
    "start_thumb_sha256": "43e52abde97ef080eb6e70cb1298f29120089afdbd06a3b81ddf3da0ea106209",
    "end_thumb_sha256": "79e9b36ecac70a8b0b844a76a530094b3fbe617e02c4242302203dc9fd9d574e",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 12,
@@ -298,8 +298,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "74c68d1763b6eb97d05a1e48dc3f0cd1d282789fd10dc63ba03e6d96fefdcc27",
    "end_thumb_sha256": "5d2408cd3181e7532f37084f85e685626e9a58c6e3608e5ee713c6c5aa132be1",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 13,
@@ -323,8 +323,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "b7e2cc4b3338c39fb62bbdf72ab667c08c86adfceb6d9b2807481fcbe18a2daf",
    "end_thumb_sha256": "2ab4bf53d66e7b8b75e36b318f8861dab853132ed6178fe75d6a7078a3dbb8db",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 14,
@@ -348,8 +348,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "ea28f00e6c5214f22e7895b5fff499e3dfe4f4dc92c4ea9490adaddc48017b69",
    "end_thumb_sha256": "c980fdf31cdd5d4be0dbb395f84072026ffb95ecd4aaff5348e7851794bf43bc",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 15,
@@ -370,8 +370,8 @@
    "review_clip_sha256": "63211d1372d5309002e2a78851612cbaeb952406ec092224a7566510e1a13ca0",
    "start_thumb_sha256": "ef36a4879b7f4547558928d65a289f780b03f7f993aec980d4fd358124335a19",
    "end_thumb_sha256": "4de6055424e205f00a9861c5035654096a40f70cbe0ba1f5e2c9bff3051c2b4a",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 16,
@@ -392,8 +392,8 @@
    "review_clip_sha256": "7856d4f95556127ac248f3abf00a2bd044cf9b336dc5a251e04c62bd853288ce",
    "start_thumb_sha256": "ddb90d953af9cc2a5f4457d4289ca13077c1c37351bc02673da0af2916093f23",
    "end_thumb_sha256": "39e29f69f4a1ac1393d130d4b1fc37cb02b83cf4204bbfc675f4d1ee409034b8",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 17,
@@ -417,8 +417,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "6cc88dd0a36374ab37de95c8e9be3237f01ccad635f6436343cd8696d1e616c0",
    "end_thumb_sha256": "f4a7899e6acdae0c34117e4c58e6443421352f881bf4a79d8e8eee3a47c8dca5",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 18,
@@ -442,8 +442,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "1d8378f803ac3d1023d18d69f6d1bc267a199cca15f4d9b5523325ebd116d291",
    "end_thumb_sha256": "97794fdc6b749baef43fa2871d6b6134fdaac4222e22f269d7a7710e27e7c525",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 19,
@@ -467,8 +467,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "cbdc5e59c5ece2da197d956178b3c0222324d9c2a181515e1f2c50bbef134326",
    "end_thumb_sha256": "79e2ec0013f7bb794428cb12fe5e7c36c2818188be64ad0c91ee01e256611956",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 20,
@@ -492,8 +492,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "4ecc7358c1042e62b5af4930d34d351e30daa0b56072af1f0bbf96759e90a920",
    "end_thumb_sha256": "433f55ee1fcc82dabd966eb0e4650c50ed50327ba5e2a822ec774720eb980317",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 21,
@@ -517,8 +517,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "5c64705d0af9323a4b922ebb28c8b00e4e385726e4a6345c9e94d1dd7882ca00",
    "end_thumb_sha256": "3c3fb715e50e5bca77725682183249533ca5a5a3d1612060fc4edb18546952ff",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 22,
@@ -539,8 +539,8 @@
    "review_clip_sha256": "97496060d918da55803acc2353ecc4693efbb99d0a269f7a61e9dbdd0a1920d6",
    "start_thumb_sha256": "ab2c0f21f6f9f68f0a91ffb458c346938c3c1314e1ee063d764dfeda3efa29ab",
    "end_thumb_sha256": "8f6bc74c711e41aad7a327eb911428ee1475c096130e224f9d3b323badbedd3a",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 23,
@@ -561,8 +561,8 @@
    "review_clip_sha256": "4ca6451d4e8e7aff55e07f9bc7ca52931d3df342396a15d6a3b111508e89dcf4",
    "start_thumb_sha256": "280fd6fcefdab945c10b2ecd81d0ed75e211c977912e71b73d6b89e1546e72b0",
    "end_thumb_sha256": "8d9e3cdd07ffc9390f202c6033e9e477d811f84167b50964f1f39a369792a752",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 24,
@@ -586,8 +586,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "868d2b397b2d557f83c2dc2ea0eebbdc4ade6cd563d96a7b29d9419e60cc36cf",
    "end_thumb_sha256": "a7953209e856aec49018a5686bdf53616ab2fc02122f09b92a0d62dc9713acaa",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 25,
@@ -611,8 +611,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "6c684796e9e2f15b1d9b2037e86e92d2250dda5ac752ac81ae5a1b715c8aacff",
    "end_thumb_sha256": "99128792f492b250e542cde9d084b467411c0ee1c0c61bb65c2f39a85d033b0b",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 26,
@@ -636,8 +636,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "f1b4df9edfbf18293fd4e46d3b603b2d5216e4172a817b2ac8b25ef8f845c91c",
    "end_thumb_sha256": "8c06e4204819b05aec23d825f2ba6a5447e13825fa32b8c214077e530e183bcd",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 27,
@@ -661,8 +661,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "31a3827f479dbabb9559ffadd384955658b9af10c17e6c6d273cc131b4271d23",
    "end_thumb_sha256": "4678e40a66ad05f062e954aeb7305859ef1d73b3cc813a5970cb5cb531cb0704",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 28,
@@ -686,8 +686,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "44c1583289d7ad3fa04325dc18af235567333403ccae2b62a6db3de4caa0c297",
    "end_thumb_sha256": "23482386a85987534250bb87ea72d2bed7454fa22f6346c621c2576916d7a00c",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 29,
@@ -711,8 +711,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "6aa3e9bc87749b9f44a190f52cb7d5fa0be3c8d5ae1aa7ecc2f042002f6a6e0d",
    "end_thumb_sha256": "3d88c813ee76bed2f791c84e48850fa39036d4d705495a5ffacf5b63aaaf9e68",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 30,
@@ -736,8 +736,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "48cf7fb12808e56f1a98c5afea769c4563f605676d506f8b5b47a566702da0de",
    "end_thumb_sha256": "cceee6cfc578e8b99cd065c671a0b0f3f1690243aede984c052a24a960463f38",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 31,
@@ -761,8 +761,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "e31d978523494ebf44f290ae4ad14afe46874825139d9b849b39a460ad139beb",
    "end_thumb_sha256": "a472263f2bbdd50ec099c7c911cc9fcf67315be6711c8c81c1bba1a1835cb0ce",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 32,
@@ -786,8 +786,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "0b6482891c92c5ee3a6af6000125fc1df39da07e4b35f9baac252b712d9f0815",
    "end_thumb_sha256": "bc04358fb18b84b763a205b47152f2dc4cb998c780b5a39245afac3a58233730",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 33,
@@ -811,8 +811,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "2ddbde0e76c0bf480f47edef0c6e6affb4054a8f2a4a59ba5faa3f5598673240",
    "end_thumb_sha256": "b64e92e11240e5b4906ac1a5e0682955b35623af24aea9d7dc2e39691c575bd0",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 34,
@@ -836,8 +836,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "467dda57b8efa3000c2ac50e1dd220d1e59ba831007ac81605de800eb646763f",
    "end_thumb_sha256": "5a162cf163c66432fcc9486666543145954b45d1360cb9d9f3fed581a4f01828",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 35,
@@ -861,8 +861,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "200b99bdbbacdc0dffa9c7cac70b1154e37b13e9fa306bb640ef5b675a62ab2e",
    "end_thumb_sha256": "b0876782a615ac8c4dd7e4f5d326cc60ec2d4d98bc0865540a4ffe1845d6d76e",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 36,
@@ -886,8 +886,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "418bc6d412c1d5609213a027a124e2b0b32d6829f12473344a32d185882c4786",
    "end_thumb_sha256": "1dba4d7d285e407518a2695df850bfaa5193ec3c7c023334d5364234af2eaf7e",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 37,
@@ -911,8 +911,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "7fa7b240f875c5e514a4eea50e6a8eabb7b30bc238b406d15df303dcf68beefd",
    "end_thumb_sha256": "6299ced6617359065435f32873cc7eea4fa712181a98aaa168b5a56fb1128e9c",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 38,
@@ -936,8 +936,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "5a918d8f131bf5c069d4c988e5d7536313a02118e8ad0423862dc29bba900c8c",
    "end_thumb_sha256": "fbd907b14e5bbf03705a20651d4970a44cab158da92f1b4934703ab43b51367e",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 39,
@@ -961,8 +961,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "6990d6495fac43d0da00bc8a6c7756b7359ad082d8a14d427b3ee9424dd4acab",
    "end_thumb_sha256": "b6729c5f66154264fa315d028068a8e96d85dda930de448c850981223687cc77",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 40,
@@ -978,17 +978,17 @@
    "start_thumb": "thumbs/start_40.jpg",
    "end_thumb": "thumbs/end_40.jpg",
    "status_default": "pending",
-   "build_segment": "v18/segs/cards40_480.mp4",
-   "build_segment_sha256": "43c73992d99dc60dd0125ae9b0d6f3fead50034b9895868fbf3e7364693f2b27",
-   "review_clip_sha256": "d839bc883f96582955a7aea8fc0792878e8f015daf77387633f8287d894fd99a",
+   "build_segment": "v19/segs/cards40_480.mp4",
+   "build_segment_sha256": "1b88dd62b9518ac7d1cac3fc430e3fe53f67da7fda66fb32a6ca3e2be4efe3d2",
+   "review_clip_sha256": "94a010d9609b2a9b50108aaee1e28c9f3f15976744774005ad64dc7164589e74",
    "v15_build_segment_sha256": "3282d68cc986d17df2e60c87e7af1a1768aa09cc8313c9cfe9fe830dccaf9eaf",
    "build_segment_matches_v15": true,
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "8816918f204b8848d4377eb3066adff2804ac407c82c7d88a9b5bfda43ddc86d",
-   "end_thumb_sha256": "95b8d019dfed2f7926fe85f5aeea34d214b63fda17e210b8ca73f0f65d821d0b",
-   "locked_from_v17": false,
-   "updated_in_v18": true,
-   "change_note": "Reviewer note: the descending chest is replaced by the picture-accurate Topps Arctic Basketball hobby box from the next scene (#41/#42). The box is the exact box from #41/#42, composited along the chest's tracked descent, scale and camera motion; the chest is fully covered/removed. Same 118 frames, same timing. Other 41 shots unchanged from v17."
+   "end_thumb_sha256": "24e72a6c2329969651d274d78cd0df50a7f028429dd3beee85ad0b458b973171",
+   "change_note": "Reviewer note (v19): per Aaron's tweak, the descending object is now his photo of the Topps Arctic Basketball box (full photo, exact proportions and artwork, crisp edges, subtle golden rim in the beam), and it descends further: at the end of #40 the box sits about 60px lower (480x848) than in v18, just above the players' heads without covering faces. Same 118 frames, same timing. Other 41 shots unchanged from v18/v17.",
+   "locked_from_v18": false,
+   "updated_in_v19": true
   },
   {
    "shot": 41,
@@ -1012,8 +1012,8 @@
    "review_assets_identical_to_v15": true,
    "start_thumb_sha256": "f3b331e502633167ce6f71422645a0510282a9687c60a1b630d77b8905c9db1b",
    "end_thumb_sha256": "881c23ed834fcdb131460549aee86969c616a1ab69d504c64a025c54c38f2ef1",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   },
   {
    "shot": 42,
@@ -1034,14 +1034,14 @@
    "review_clip_sha256": "127977ee9bfa80d789928f5e86ca06d9b46a358d1c5226f75bbdb2de5cdd93ca",
    "start_thumb_sha256": "efb61fcf09c146be6d5cf839dc66baf7390744af22e981d7a41aec89bed9d5fe",
    "end_thumb_sha256": "d7b1c86565e3fe4424dddedb60b63ca7e87b587dbc68bf79f30f989269785c19",
-   "locked_from_v17": true,
-   "updated_in_v18": false
+   "locked_from_v18": true,
+   "updated_in_v19": false
   }
  ],
  "untouched_all_match": true,
- "social_master": "/workspace/heros-journey/suncoast_arctic_heros_journey_v18_1080x1920_social.mp4",
- "social_master_sha256": "5f931bea16febeccc911cbd73a9aae4846dfb6f372f2d1d5b91ce156a7f7c9b2",
- "locked_from_v17": [
+ "social_master": "/workspace/heros-journey/suncoast_arctic_heros_journey_v19_1080x1920_social.mp4",
+ "social_master_sha256": "5c17b42771cd93e3adf524702ffb66f03c841e072bb40ac45db85a1af26dd5e4",
+ "locked_from_v18": [
   1,
   2,
   3,
@@ -1084,7 +1084,7 @@
   41,
   42
  ],
- "updated_in_v18": [
+ "updated_in_v19": [
   40
  ]
 }
