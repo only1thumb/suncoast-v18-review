@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Logan the Naruto Breaker — Origin Story Teaser v1 · Shot Review</title>
+<title>Logan the Naruto Breaker — Origin Story Teaser v2 · Shot Review</title>
 <style>
 :root{
   --bg:#f4f5f7; --panel:#ffffff; --panel2:#eef0f3; --text:#16181d; --muted:#5d6470; --line:#d9dde3;
@@ -63,16 +63,16 @@ dialog textarea{min-height:50vh;font-size:14px}
 </style>
 </head>
 <body>
-<div class="top"><h1>Logan Naruto Breaker — Origin Teaser v1</h1><span class="saved" id="saved"></span></div>
+<div class="top"><h1>Logan Naruto Breaker — Origin Teaser v2</h1><span class="saved" id="saved"></span></div>
 <div class="wrap">
   <div class="card">
-    <h2>Full teaser · 18.8s · 6 shots</h2>
+    <h2>Full teaser · 20.5s · 6 shots</h2>
     <div class="master">
-      <video src="logan_origin_teaser_v1.mp4" poster="thumbs/start_01.jpg" controls playsinline webkit-playsinline preload="metadata"></video>
+      <video src="logan_origin_teaser_v2_480x848.mp4?v=2" poster="thumbs/start_01.jpg?v=2" controls playsinline webkit-playsinline preload="metadata"></video>
       <div class="info">
-        <div>90s cel-anime OVA teaser. Silent track included so you can drop music on it in Instagram / CapCut.</div>
-        <a class="btn" href="logan_origin_teaser_v1.mp4" download>⬇ Download 480×848</a>
-        <a class="btn" href="logan_origin_teaser_v1_1080x1920.mp4" download>⬇ Download 1080×1920</a>
+        <div>90s cel-anime OVA teaser. v2 audio: soft waves + muffled Japanese yelling (Shot 1), loud indoor Japanese yelling (2A, 2B), muted yelling fading out (Shot 3), silence on Shots 4–5 for your music drop.</div>
+        <a class="btn" href="logan_origin_teaser_v2_480x848.mp4?v=2" download>⬇ Download 480×848</a>
+        <a class="btn" href="logan_origin_teaser_v2_1080x1920_social.mp4?v=2" download>⬇ Download 1080×1920</a>
         <div class="muted">Review each shot below: tap ✓ Lock or ✎ Needs Edit and leave a note. Then tap <b>Copy Feedback</b> and paste it into chat.</div>
       </div>
     </div>
@@ -88,17 +88,18 @@ dialog textarea{min-height:50vh;font-size:14px}
 <div class="toast" id="toast"></div>
 <script>
 const SHOTS = [
- {n:1, id:"Shot 1",  name:"Beach / Shop",      sf:0,   ef:63,  desc:"Locked v19 establishing shot: Florida Gulf Coast beach, alligators, boardwalk and the coastal Suncoast Sports shop, slow glide in."},
- {n:2, id:"Shot 2A", name:"Ashley 99%",        sf:64,  ef:159, desc:"Ashley yelling and pointing at the 99% 目標 chalkboard (faint BANNED list, bulging yen safe on the floor). Red 怒!! impact kanji + yellow subtitle “NINETY-NINE PERCENT?! / NOT GOOD ENOUGH!!”"},
- {n:3, id:"Shot 2B", name:"Breakers",          sf:160, ef:231, desc:"Alex cowering in front, Nico, Bill and DonDon sweating behind him. No text."},
- {n:4, id:"Shot 3",  name:"Logan Corner",      sf:232, ef:283, desc:"Logan sitting in the shadowed corner, eyes hidden, hanging lamps above. Faint red echo 怒!! top-left."},
- {n:5, id:"Shot 4",  name:"Naruto Morph",      sf:284, ef:403, desc:"Logan rises as the golden aura ignites and transforms into Naruto Logan, ending on a menacing smirk at the camera. No text."},
- {n:6, id:"Shot 5",  name:"つづく...",           sf:404, ef:451, desc:"Hard cut to black beat, then golden つづく... end card with film grain."}
+ {n:1, id:"Shot 1",  name:"Beach / Shop",      sf:0,   ef:63,  desc:"Locked v19 establishing shot: Florida Gulf Coast beach, alligators, boardwalk and the coastal Suncoast Sports shop, slow glide in. v2 audio: soft crashing waves + muffled Japanese woman yelling from inside the shop."},
+ {n:2, id:"Shot 2A", name:"Ashley 99%",        sf:64,  ef:159, desc:"Ashley yelling and pointing at the 99% 目標 chalkboard (faint BANNED list, bulging yen safe on the floor). v2: English subtitles removed; red 怒!! impact kanji kept. Ashley points forward, up/back at the 99%, then forward again. Loud indoor Japanese yelling."},
+ {n:3, id:"Shot 2B", name:"Breakers",          sf:160, ef:231, desc:"v2: polo names added — NICO, BILL, DONDON, ALEX. Alex cowering in front, the others sweating behind him. Woman still loudly yelling in Japanese at them."},
+ {n:4, id:"Shot 3",  name:"Logan Corner",      sf:232, ef:322, desc:"v2: stretched to 3.79s with a slow push-in for suspense; warm skin-tone hands. Logan sitting in the shadowed corner, eyes hidden, hanging lamps above. Japanese yelling continues, more muted, fading out before Shot 4."},
+ {n:5, id:"Shot 4",  name:"Naruto Morph",      sf:323, ef:442, desc:"Logan rises as the golden aura ignites and transforms into Naruto Logan, ending on a menacing smirk at the camera. No text. LOCKED from v1 (unchanged). Silent for your music drop."},
+ {n:6, id:"Shot 5",  name:"つづく...",           sf:443, ef:490, desc:"Hard cut to black beat, then golden つづく... end card with film grain. LOCKED from v1 (unchanged)."}
 ];
-const FPS=24, KEY="logan_origin_v1_review";
+const FPS=24, KEY="logan_origin_v2_review";
 const pad=n=>String(n).padStart(2,"0");
 const tc=f=>{const t=f/FPS;return "0:"+(t<10?"0":"")+t.toFixed(2);};
-let state={}; try{state=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){state={};}
+const FILES={1:"shot1",2:"shot2a",3:"shot2b",4:"shot3",5:"shot4",6:"shot5"};
+let state={5:{status:"locked",note:""},6:{status:"locked",note:""}}; try{const sv=JSON.parse(localStorage.getItem(KEY)||"null"); if(sv) state=sv;}catch(e){}
 const st=n=>state[n]||(state[n]={status:"unreviewed",note:""});
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));document.getElementById("saved").textContent="Saved ✓";}catch(e){document.getElementById("saved").textContent="Not saved";}counts();}
 function counts(){let l=0,e=0;for(const s of SHOTS){const c=st(s.n).status;if(c==="locked")l++;if(c==="edit")e++;}document.getElementById("counts").textContent=l+" locked · "+e+" edit";}
@@ -108,7 +109,7 @@ for(const s of SHOTS){
   const d=document.createElement("div"); d.className="card shot"; d.id="shot"+s.n;
   d.innerHTML='<div class="sh"><span class="shotno">'+s.id+'</span><b>'+s.name+'</b><span class="meta">'+tc(s.sf)+'–'+tc(s.ef+1)+' · '+dur+'s</span><span class="rev"></span></div>'+
     '<div class="label">'+s.desc+'</div>'+
-    '<div class="row"><video src="shots/shot_'+nn+'.mp4" poster="thumbs/start_'+nn+'.jpg" controls playsinline webkit-playsinline muted loop preload="none"></video>'+
+    '<div class="row"><video src="shots/'+FILES[s.n]+'.mp4?v=2" poster="thumbs/start_'+nn+'.jpg?v=2" controls playsinline webkit-playsinline loop preload="none"></video>'+
     '<div class="ctl"><div class="st"><button data-s="locked">✓ Lock</button><button data-s="edit">✎ Needs Edit</button></div>'+
     '<textarea placeholder="Notes for '+s.id+'…"></textarea><button data-s="unreviewed" style="align-self:flex-start;font-size:13px">Clear status</button></div></div>';
   list.appendChild(d);
@@ -122,7 +123,7 @@ function paint(d,s){const c=st(s.n).status;d.classList.toggle("s-locked",c==="lo
   d.querySelectorAll("button[data-s]").forEach(b=>{b.classList.remove("on-locked","on-edit");if(b.dataset.s===c&&c!=="unreviewed")b.classList.add("on-"+c);});}
 document.querySelectorAll("video").forEach(v=>v.addEventListener("play",()=>{document.querySelectorAll("video").forEach(o=>{if(o!==v)o.pause();});}));
 function exportText(){
-  const L=["Logan the Naruto Breaker — Origin Story Teaser v1 review"];
+  const L=["Logan the Naruto Breaker — Origin Story Teaser v2 review"];
   for(const s of SHOTS){const c=st(s.n);const v=c.status==="locked"?"LOCKED":c.status==="edit"?"NEEDS EDIT":"Unreviewed";
     L.push(s.id+" ("+s.name+") | "+v+(c.note&&c.note.trim()?" | "+c.note.trim().replace(/\n/g," / "):""));}
   const g=(document.getElementById("overall")||{}).value; if(g&&g.trim())L.push("Overall: "+g.trim());
@@ -132,7 +133,7 @@ function toast(m){const t=document.getElementById("toast");t.textContent=m;t.cla
 document.getElementById("copyBtn").addEventListener("click",async()=>{const text=exportText();
   try{await navigator.clipboard.writeText(text);toast("Feedback copied");}
   catch(e){const fb=document.getElementById("fb"),tx=document.getElementById("fbText");tx.value=text;fb.showModal();tx.focus();tx.select();}});
-document.getElementById("dlBtn").addEventListener("click",()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([exportText()],{type:"text/plain"}));a.download="logan-origin-v1-review-notes.txt";document.body.appendChild(a);a.click();a.remove();});
+document.getElementById("dlBtn").addEventListener("click",()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([exportText()],{type:"text/plain"}));a.download="logan-origin-v2-review-notes.txt";document.body.appendChild(a);a.click();a.remove();});
 counts();
 </script>
 </body>
